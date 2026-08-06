@@ -6,7 +6,8 @@ import NavigationLifecycle from "@/components/NavigationLifecycle";
 import { profile } from "@/data/profile";
 
 const siteUrl =
-  process.env.NEXT_PUBLIC_SITE_URL ??
+  process.env.NEXT_PUBLIC_SITE_URL ||
+  profile.social.website ||
   (process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "http://localhost:3000");
 
 export const metadata: Metadata = {
