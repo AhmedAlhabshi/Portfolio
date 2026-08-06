@@ -15,7 +15,7 @@ export const profile: Profile = {
   social: {
     linkedin: "https://www.linkedin.com/in/ahmed-alhabshi",
     github: "https://github.com/AhmedAlhabshi",
-    website: "", // TODO: final domain not yet chosen (ahmedalhebshi.com / .dev)
+    website: "https://ahmed-alhebshi.vercel.app"
   },
   cvUrl: "/files/Ahmed_Alhebshi_CV.pdf",
 
