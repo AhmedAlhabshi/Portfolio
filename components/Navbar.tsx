@@ -9,7 +9,7 @@ interface NavLink { label: string; href: string; }
 interface NavbarProps { name: string; links?: NavLink[]; }
 
 const defaultLinks: NavLink[] = [
-  { label: "Projects", href: "/#projects" },
+  { label: "Work", href: "/#projects" },
   { label: "About", href: "/#about" },
   { label: "Experience", href: "/#experience" },
   { label: "Skills", href: "/#skills" },
@@ -29,18 +29,17 @@ export default function Navbar({ name, links = defaultLinks }: NavbarProps) {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  const ink = onProjectPage ? "text-white" : "text-ink";
-  const muted = onProjectPage ? "text-white/55 hover:text-white" : "text-ink/55 hover:text-ink";
-  const shell = onProjectPage ? "border-white/10 bg-[#090a0d]/90" : "border-ink/10 bg-paper/90";
+  const ink = "text-white";
+  const muted = "text-white/65 hover:text-white";
+  const shell = "border-white/10 bg-[#1e1c1a]/95";
 
   return (
-    <header className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled || open ? `border-b backdrop-blur-xl ${shell}` : "bg-transparent"}`}>
+    <header className={`studio-nav fixed inset-x-0 top-0 z-50 transition-all duration-300 ${scrolled || open ? `border-b backdrop-blur-xl ${shell}` : "border-b border-white/10 bg-[#1e1c1a]/80"}`}>
       <nav className="mx-auto flex h-20 w-full max-w-content items-center justify-between px-5 sm:px-8 lg:px-10" aria-label="Primary navigation">
         <Link href="/" className={`group flex items-center gap-3 ${ink}`} onClick={() => setOpen(false)}>
           <BrandMark className="size-9 shrink-0 transition-transform group-hover:rotate-6" />
           <span className="leading-none">
             <span className="block text-sm font-bold tracking-[-0.02em]">{name}</span>
-            <span className={`mt-1 block font-mono text-[8px] uppercase tracking-[0.24em] ${onProjectPage ? "text-white/35" : "text-ink/40"}`}>AI / Software</span>
           </span>
         </Link>
 

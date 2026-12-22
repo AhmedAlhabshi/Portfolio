@@ -8,7 +8,7 @@ import type { Profile, EducationItem, ContactInfo } from "@/types/profile";
 export const profile: Profile = {
   name: "Ahmed Alhebshi",
   arabicName: "أحمد الحبشي",
-  title: "AI Engineer & Software Developer",
+  title: "AI Specialist & Software Developer",
   location: "Jeddah, Saudi Arabia",
   email: "a.alhabshi2002@gmail.com",
   phone: "+966 535744113",
@@ -19,13 +19,13 @@ export const profile: Profile = {
   },
   cvUrl: "/files/Ahmed_Alhebshi_CV.pdf",
 
-  headline: "AI Engineer & Software Developer",
+  headline: "AI Specialist & Software Developer",
   shortIntro:
     "I build practical AI-powered systems, web applications, and automation solutions that turn real-world business challenges into efficient digital products.",
   availability: "Open to AI & Software Development Opportunities",
 
   aboutShort:
-    "I am an Artificial Intelligence graduate from Bahçeşehir University with hands-on experience in software development, automation, and IT. My focus is turning technical ideas into useful products that solve clear business and user problems.",
+    "I'm an AI Specialist at BTC Networks and an Artificial Intelligence graduate from Bahçeşehir University. I build AI-powered applications, full-stack platforms, and automation systems, taking ideas from concept to deployment.",
   aboutFull: [
     "I studied Artificial Intelligence at Bahçeşehir University and developed practical experience across software development, automation, and IT. That combination gave me a strong technical foundation and a clear interest in applying AI beyond the classroom.",
     "I build practical AI-powered products, scalable web platforms, and automation systems that solve real business problems. Misnad, the Diamond Tools E-commerce Platform, and the Automated Booking System each reflect a different way technology can simplify complex work and create useful outcomes.",

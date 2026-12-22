@@ -5,6 +5,13 @@ import type { ExperienceItem } from "@/types/profile";
  */
 export const experience: ExperienceItem[] = [
   {
+    company: "BTC Networks (Baud Telecom Company)",
+    position: "Artificial Intelligence Specialist",
+    location: "Saudi Arabia",
+    period: "2026 - Present",
+    responsibilities: [],
+  },
+  {
     company: "Diamond Tools & Equipment",
     position: "IT Engineer & Web Developer",
     location: "Jeddah, Saudi Arabia",

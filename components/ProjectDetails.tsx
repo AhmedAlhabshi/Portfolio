@@ -2,6 +2,7 @@ import type { ReactNode } from "react";
 import type { Project } from "@/types/project";
 import Reveal from "@/components/Reveal";
 import ProjectImageViewer from "@/components/ProjectImageViewer";
+import { CrmPreview } from "@/components/ProjectStudio";
 
 interface ProjectDetailsProps { project: Project; }
 
@@ -39,7 +40,7 @@ export default function ProjectDetails({ project }: ProjectDetailsProps) {
 
           <Reveal delay={120}>
             <div className="mt-12">
-              <ProjectImageViewer key={`${project.slug}-cover`} images={[project.coverImage]} projectName={project.name} variant="cover" />
+              {project.slug === "dit-crm" ? <div className="studio-media max-w-4xl"><CrmPreview /></div> : <ProjectImageViewer key={`${project.slug}-cover`} images={[project.coverImage]} projectName={project.name} variant="cover" />}
             </div>
           </Reveal>
 

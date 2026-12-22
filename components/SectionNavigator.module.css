@@ -1,0 +1,9 @@
+.rail { display: none; }
+@media (min-width: 1200px) {
+  .rail { position: fixed; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; right: 15px; top: 50%; transform: translateY(-50%); z-index: 40; padding: 9px 4px; border: 1px solid #ffffff16; border-radius: 28px; background: #201e1b90; backdrop-filter: blur(10px); }
+  .rail a { position: relative; display: grid; place-items: center; width: 18px; height: 22px; border-radius: 50%; }
+  .dot { height: 5px; width: 5px; border: 1px solid #cbbda9; border-radius: 50%; opacity: .65; transition: height .35s, background .35s, opacity .35s; }
+  .active .dot { height: 19px; background: #d8cbb8; opacity: 1; border-radius: 6px; }
+  .tooltip { position: absolute; right: calc(100% + 11px); top: 50%; transform: translate(4px,-50%); opacity: 0; visibility: hidden; background: #24211d; border: 1px solid #ffffff27; padding: 5px 10px; border-radius: 4px; color: #e9ded0; font-size: 11px; white-space: nowrap; pointer-events: none; transition: opacity .2s, transform .2s, visibility .2s; }
+  .rail a:hover .tooltip, .rail a:focus-visible .tooltip { opacity: 1; visibility: visible; transform: translate(0,-50%); }
+}
